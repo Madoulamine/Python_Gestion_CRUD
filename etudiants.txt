@@ -1,0 +1,2 @@
+2304007899;Balde;Ibrahima Sory;17;3;{'Linux': 5.0, 'JavaScript': 6.0, 'Python': 7.0, 'Oracle': 9.0}
+2304004128;Diallo;Mamadou Lamine;17;3;{'Linux': 8.0, 'JavaScript': 9.0, 'Python': 8.0, 'Oracle': 7.5}
